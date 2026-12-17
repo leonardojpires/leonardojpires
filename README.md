@@ -20,7 +20,7 @@ I'm a full-stack web developer who is passionate about building digital solution
 
 ### Languages
 
-`JavaScript` · `TypeScript` · `PHP` · `SQL`
+`JavaScript` · `TypeScript` · `PHP` · `Python` · `SQL`
 
 ### Backend
 
